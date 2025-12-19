@@ -1,0 +1,2 @@
+C:/Users/rowna/Downloads/IT14 Project/campus_chronicles/android/app/.cxx/Debug/2f1j4l3g/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/rowna/Downloads/IT14 Project/campus_chronicles/android/app/.cxx/Debug/2f1j4l3g/x86_64/CMakeFiles/rebuild_cache.dir

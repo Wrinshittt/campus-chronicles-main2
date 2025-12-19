@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "393414520708",
+    "project_id": "campus-chronicles-53949",
+    "storage_bucket": "campus-chronicles-53949.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:393414520708:android:24cb6f7815f6306f0e77d1",
+        "android_client_info": {
+          "package_name": "com.example.campus_chronicles"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "393414520708-h3n4rpobdcjfejpbf2rp5ivuulbck97u.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAc7tdRNDK2GI7WW3rCk986bEDc_zfDUu0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "393414520708-h3n4rpobdcjfejpbf2rp5ivuulbck97u.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "393414520708-udmi9dj42ish4qpvt86cebl5mh2gpgi6.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.campusChronicles"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
